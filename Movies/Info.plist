@@ -19,7 +19,7 @@
 	<key>CFBundleVersion</key>
 	<string>1</string>
 	<key>TMDB_ACCESS_TOKEN</key>
-	<string></string>
+	<string>eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJkNTc0ZDhhMWE4ODU0YmY3YTc5ZDkzMDdjYWJlNTE0YSIsIm5iZiI6MTc5NjE4MTIyMy45NjEsInN1YiI6IjZiMGY4Y2U3NTk0NzJlZjRhMDJkNWQ0ZCIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.6hoDcnHka16Xh54fAGAWXFc0mPgaHzEhELRXjCjKYwU</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UISupportedInterfaceOrientations</key>
